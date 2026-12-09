@@ -1,7 +1,7 @@
 # 🧠 Multimodal Resume–Job Matching & Skill Gap Analysis
 
 <p align="center">
-  **An Intelligent, Research-Ready Resume Matching and Skill Gap Analysis System**
+  <b>An intelligent, research-ready resume matching and skill gap analysis system</b>
 </p>
 
 <p align="center">
@@ -9,7 +9,8 @@
   <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit" />
   <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange?logo=scikitlearn" />
   <img src="https://img.shields.io/badge/Status-Active%20Development-success" />
-  <img src="https://img.shields.io/badge/License-To%20Be%20Defined-lightgrey" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+  <a href="https://github.com/Shreyansh114/Resume-Job-Matching-And-Skill-Gap-Analysis/actions/workflows/ci.yml"><img src="https://github.com/Shreyansh114/Resume-Job-Matching-And-Skill-Gap-Analysis/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
 </p>
 
 ---
@@ -106,10 +107,7 @@ The project follows a modular machine-learning pipeline:
 ## 📁 Project Structure
 
 ```text
-supervised-project/
-│
-├── .streamlit/
-│   └── config.toml
+supervised-project/          # project root inside this repository
 │
 ├── app/
 │   ├── app.py
@@ -155,8 +153,8 @@ supervised-project/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd supervised-project
+git clone https://github.com/Shreyansh114/Resume-Job-Matching-And-Skill-Gap-Analysis.git
+cd Resume-Job-Matching-And-Skill-Gap-Analysis/supervised-project
 ```
 
 ### 2. Create a Virtual Environment
@@ -335,7 +333,7 @@ Potential research extensions include:
 
 ## 🧪 Testing & Code Quality
 
-Run the complete test suite:
+Run the complete test suite (13 tests) from `supervised-project/`:
 
 ```bash
 pytest
@@ -384,9 +382,10 @@ The system aims to make resume evaluation more understandable by showing not onl
 ---
 
 <p align="center">
-
-**Built with Python, Machine Learning & NLP**
-
-*Making Resume Matching More Explainable and Skill Development More Actionable.*
-
+  <b>Built with Python, Machine Learning &amp; NLP</b><br />
+  <i>Making resume matching more explainable and skill development more actionable.</i>
 </p>
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
